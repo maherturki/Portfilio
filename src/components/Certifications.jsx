@@ -18,10 +18,7 @@ const CertificationCard = ({ certification }) => (
     </span>
     <div className='certification-content'>
       <h3>{certification.name}</h3>
-      <p>
-        {certification.organization}
-        {certification.date ? ` · ${certification.date}` : ""}
-      </p>
+      <p>{certification.organization}</p>
       {certification.certificate_link && (
         <a
           href={certification.certificate_link}

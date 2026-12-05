@@ -130,7 +130,6 @@ export const certifications = [
   {
     name: "Machine Learning Specialization",
     organization: "DeepLearning.AI",
-    date: "Aug 2024",
     image: certMachineLearningSpecialization,
     certificate_link:
       "https://www.coursera.org/account/accomplishments/specialization/6DD60XH14WOT",
@@ -138,7 +137,6 @@ export const certifications = [
   {
     name: "Oracle Cloud Infrastructure 2024 Certified AI Foundations Associate",
     organization: "Oracle",
-    date: "Jul 2024",
     image: certOracleAiFoundations,
     certificate_link:
       "https://brm-certview.oracle.com/ords/certview/ecertificate?ssn=OC5207776&trackId=OCI24AICFA&key=dc50458db50d7f493a5ab401729463c1bb2bee14",
@@ -146,7 +144,6 @@ export const certifications = [
   {
     name: "IBM Artificial Intelligence Fundamentals",
     organization: "IBM",
-    date: "Sep 2024",
     image: certArtificialIntelligence,
     certificate_link:
       "https://www.credly.com/badges/ff3f08fb-fd1e-48b2-bdb0-b61bb3bf2ab9/linked_in_profile",
@@ -154,7 +151,6 @@ export const certifications = [
   {
     name: "IBM Cloud Computing Fundamentals",
     organization: "IBM",
-    date: "Sep 2024",
     image: certCloudComputing,
     certificate_link:
       "https://www.credly.com/badges/a2c22954-bcc6-488a-9945-10d0feffae81/linked_in_profile",
@@ -162,7 +158,6 @@ export const certifications = [
   {
     name: "IBM Machine Learning Specialist — Associate",
     organization: "IBM",
-    date: "Aug 2024",
     image: certMachineLearningAssociate,
     certificate_link:
       "https://www.credly.com/badges/9244edd5-15d5-4fb9-b8db-305ff4ed6381/linked_in_profile",
