@@ -398,6 +398,7 @@ summary:focus-visible {
   min-height: 40px;
   align-items: center;
   justify-content: center;
+  gap: 7px;
   padding: 0 15px;
   border: 1px solid var(--border);
   border-radius: 8px;
@@ -410,6 +411,38 @@ summary:focus-visible {
 .nav-cv:hover {
   border-color: var(--accent-hover-border);
   background: var(--accent-hover-surface);
+}
+
+.nav-cv-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.cv-mobile-action {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.footer-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.nav-cv-actions .nav-cv {
+  padding-inline: 9px;
+  font-size: 0.68rem;
+}
+
+.nav-cv svg,
+.mobile-nav-link svg,
+.footer-link svg,
+.button-secondary svg {
+  width: 16px;
+  height: 16px;
+  flex: 0 0 16px;
 }
 
 .theme-toggle {

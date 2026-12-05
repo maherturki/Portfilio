@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 
 import { socialLinks } from "../constants";
+import { CVViewLink, CVDownloadLink } from "./CVLinks";
 import HeroVisual from "./HeroVisual";
 
 const Hero = () => (
@@ -30,13 +31,8 @@ const Hero = () => (
           <a className='button-secondary' href='#contact'>
             Get in touch
           </a>
-          <a
-            className='button-secondary'
-            href='/resume.pdf'
-            download='Maher_Turki_AI_Engineer_CV.pdf'
-          >
-            Download CV
-          </a>
+          <CVViewLink className='button-secondary' />
+          <CVDownloadLink className='button-secondary' />
         </div>
 
         <div className='hero-socials' aria-label='Social profiles'>

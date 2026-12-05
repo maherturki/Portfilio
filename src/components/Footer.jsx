@@ -1,4 +1,5 @@
 import { socialLinks } from "../constants";
+import { CVViewLink, CVDownloadLink } from "./CVLinks";
 
 const Footer = () => (
   <footer className='site-footer'>
@@ -33,9 +34,8 @@ const Footer = () => (
             {link.name}
           </a>
         ))}
-        <a className='footer-link' href='/resume.pdf' download>
-          CV
-        </a>
+        <CVViewLink className='footer-link' />
+        <CVDownloadLink className='footer-link' />
       </nav>
     </div>
   </footer>

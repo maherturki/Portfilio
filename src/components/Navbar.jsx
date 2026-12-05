@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 
 import { navLinks } from "../constants";
+import { CVViewLink, CVDownloadLink } from "./CVLinks";
 
 const Navbar = ({ theme, onThemeToggle }) => {
   const [activeSection, setActiveSection] = useState("");
@@ -161,13 +162,10 @@ const Navbar = ({ theme, onThemeToggle }) => {
           ))}
         </nav>
 
-        <a
-          className='nav-cv'
-          href='/resume.pdf'
-          download='Maher_Turki_AI_Engineer_CV.pdf'
-        >
-          Download CV
-        </a>
+        <div className='nav-cv-actions'>
+          <CVViewLink className='nav-cv' />
+          <CVDownloadLink className='nav-cv' />
+        </div>
 
         <button
           className='theme-toggle'
@@ -255,14 +253,16 @@ const Navbar = ({ theme, onThemeToggle }) => {
                     </li>
                   ))}
                   <li>
-                    <a
-                      className='mobile-nav-link'
-                      href='/resume.pdf'
-                      download='Maher_Turki_AI_Engineer_CV.pdf'
+                    <CVViewLink
+                      className='mobile-nav-link cv-mobile-action'
                       onClick={closeMenu}
-                    >
-                      Download CV
-                    </a>
+                    />
+                  </li>
+                  <li>
+                    <CVDownloadLink
+                      className='mobile-nav-link cv-mobile-action'
+                      onClick={closeMenu}
+                    />
                   </li>
                 </ul>
               </nav>
